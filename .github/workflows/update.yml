@@ -53,6 +53,11 @@ jobs:
         uses: actions/configure-pages@v6
       - name: Build the site
         run: python -m stemed_deadlines --out output --previous "${{ steps.pages.outputs.base_url }}"
+      - name: Write the sitemap for search engines
+        run: |
+          if [ -f "$RUNNER_TEMP/stemedplus-theme/sitemap.py" ]; then
+            python "$RUNNER_TEMP/stemedplus-theme/sitemap.py" output https://stemedplus.github.io/stemed-deadlines/
+          fi
       - uses: actions/upload-pages-artifact@v5
         with:
           path: output
