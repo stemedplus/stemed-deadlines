@@ -7,7 +7,7 @@ This board uses the shared STEMEd+ pipeline. For how every board works and the c
 | **Site** | stemedplus.github.io/stemed-deadlines |
 | **Repository** | stemedplus/stemed-deadlines |
 | **Updates** | Daily at 13:41 UTC, after the boards it reads have built, on push, and by hand (`update.yml`) |
-| **Sources** | The deadline calendars (`feeds/deadlines.ics`) of Funding, Awards, Conferences, and Professional Development, listed in `config/sources.json`. If one can't be reached, its deadlines from the last published `deadlines.json` are kept. |
+| **Sources** | The deadline calendars (`feeds/deadlines.ics`) of Funding, Awards, Conferences, Professional Development, and Jobs, listed in `config/sources.json`. If one can't be reached, its deadlines from the last published `deadlines.json` are kept. |
 | **Build** | `python -m stemed_deadlines --out output` |
 | **Add or fix** | Fix the listing on the source board; Deadlines picks it up the next day |
 
